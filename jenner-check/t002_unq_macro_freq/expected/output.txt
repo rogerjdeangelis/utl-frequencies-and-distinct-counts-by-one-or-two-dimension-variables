@@ -1,0 +1,13 @@
+                               Dataset=pain_study  frequecies and distinct count for trt
+
+Drive train type  UNIQUE_USUBJID  OBSEVATIONS
+----------------  --------------  -----------
+ASPIRIN                       15           17
+IBUPROEN                       5            6
+Placebo                        7            7
+                               Dataset=pain_study  frequecies and distinct count for race
+
+Manufacturer  UNIQUE_USUBJID  OBSEVATIONS
+------------  --------------  -----------
+MARTIAN                   10           11
+OTHER                     15           19
