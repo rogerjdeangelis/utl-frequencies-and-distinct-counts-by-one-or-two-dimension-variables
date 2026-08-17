@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_unq_macro_freq",
+  "source_file": "utl-frequencies-and-distinct-counts-by-one-or-two-dimension-variables.sas",
+  "source_blob_sha": "52dedc9c77ecf740587344ec3052bb503a0ee44f",
+  "source_commit": "4df00537b4c9d4dee1ca533d434a06f3c4b15fd3",
+  "notes": "Caller for the %unq macro (defined /cmd parmbuff upstream, driven by &syspbuff which only populates in an interactive windowing session). Kept the macro's real DOSUBL'd PROC SQL body (count(distinct(usubjid)), count(*), GROUP BY) and swapped &syspbuff for ordinary macro parameters (dsn, arg) so it runs headless. Passed an explicit dataset name (pain_study) rather than the upstream _last_ reference -- Jenner's PROC SQL currently fails to resolve the reserved _last_ dataset name (regression test filed separately, tracked internally, not part of this PR)."
+}

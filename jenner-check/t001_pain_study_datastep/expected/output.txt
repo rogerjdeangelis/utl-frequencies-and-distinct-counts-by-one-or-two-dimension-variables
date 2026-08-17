@@ -1,0 +1,27 @@
+                Dataset=pain_study  frequencies and distinct count for trt race (hardcoded for usubjid)
+
+Drive train type  Manufacturer  UNIQUE_USUBJID  OBSEVATIONS
+----------------  ------------  --------------  -----------
+ASPIRIN           MARTIAN                    4            4
+ASPIRIN           OTHER                     11           13
+IBUPROEN          MARTIAN                    4            4
+IBUPROEN          OTHER                      2            2
+Placebo           MARTIAN                    3            3
+Placebo           OTHER                      4            4
+                Dataset=pain_study  frequencies and distinct count for trt race (hardcoded for usubjid)
+
+
+     trt   race  usubjid  pain_level
+--------  -----  -------  ----------
+ASPIRIN   OTHER        7           0
+Placebo   OTHER       11           1
+ASPIRIN   OTHER        7           0
+Placebo   OTHER        1           1
+IBUPROEN  OTHER       13           1
+ASPIRIN   OTHER        1           5
+ASPIRIN   OTHER        2           9
+ASPIRIN   OTHER       29           8
+ASPIRIN   OTHER       12           4
+ASPIRIN   OTHER       10           5
+
+... 20 more observations (showing 10 of 30)

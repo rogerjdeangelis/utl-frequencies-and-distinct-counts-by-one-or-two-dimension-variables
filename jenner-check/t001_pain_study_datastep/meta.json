@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pain_study_datastep",
+  "source_file": "utl-frequencies-and-distinct-counts-by-one-or-two-dimension-variables.sas",
+  "source_blob_sha": "52dedc9c77ecf740587344ec3052bb503a0ee44f",
+  "source_commit": "4df00537b4c9d4dee1ca533d434a06f3c4b15fd3",
+  "notes": "The pain_study DATA step (builds mock trial data from sashelp.cars via SELECT/WHEN recoding) copied verbatim, plus the PROC SQL unique-count-by-group query the post's macros DOSUBL internally -- run directly against pain_study instead of through the clipboard-driven %unqh macro so it's runnable headless. No data substitution needed; sashelp.cars is the repo's own input source."
+}

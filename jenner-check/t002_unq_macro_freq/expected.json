@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T11:13:50Z",
+  "_captured_run_id": "r_4d68c4133678458d84f8c3b884925b60",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA pain_study",
+    "NOTE: Wrote pain_study (30 rows, 4 columns).",
+    "Dataset=pain_study  frequecies and distinct count for trt",
+    "Dataset=pain_study  frequecies and distinct count for race"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T11:13:50Z",
+  "_captured_run_id": "r_39ca398a61074f3ba810cd30b671948e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA pain_study",
+    "NOTE: Read 30 rows from sashelp.cars.",
+    "NOTE: Wrote pain_study (30 rows, 4 columns).",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
